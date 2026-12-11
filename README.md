@@ -1,43 +1,83 @@
 <div align="center">
 
-<img src="header.gif" alt="Abisinan Cp, Data Analyst" width="900" />
+<!-- Animated Water Banner with ABISINAN CP text embedded -->
+<img src="./water-name-banner.gif" width="100%" alt="Abisinan CP - Water Animation"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-07101f?style=for-the-badge)](https://www.linkedin.com/in/abisinan-cp)
-[![Email](https://img.shields.io/badge/Email-07101f?style=for-the-badge)](mailto:abisinan.cp@gmail.com)
+### 📊 Aspiring Data Analyst | SQL | Excel | Power BI
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Aspiring+Data+Analyst;Turning+Data+into+Insights;Learning+%7C+Building+%7C+Growing" />
 
 </div>
 
-<img src="divider.gif" alt="" width="100%" />
+---
 
-## About
-BCom Finance graduate, training in data analytics at Route Upskill Academy. I learn by building real dashboards and analyses.
+## 🚀 About Me
 
-## Tools
-![SQL](https://img.shields.io/badge/SQL-2dd4bf?style=flat-square)
-![Python](https://img.shields.io/badge/Python-2dd4bf?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power_BI-2dd4bf?style=flat-square)
-![Tableau](https://img.shields.io/badge/Tableau-2dd4bf?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-2dd4bf?style=flat-square)
+- 🎓 B.Com Graduate.
+- 📊 Currently pursuing Data Analytics at Route Upskill Academy, Calicut.
+- 💡 Interested in Data Analytics and Business Intelligence.
+- 📈 Passionate about transforming raw data into meaningful insights.
+- 🌱 Continuously learning and building practical projects.
 
-<img src="divider.gif" alt="" width="100%" />
+---
 
-## Projects
-| Project | Focus |
-|---|---|
-| [FIFA 2026 Analysis](https://github.com/abisinan-cp/FIFA-2026-Project-analysis-Final-project-) | Player performance and scoring efficiency |
-| [StreamPulse](https://github.com/abisinan-cp/StreamPulse-Subscription-Churn-Content-Performance-Analytics) | Subscription churn and content performance |
-| [Data Modeling](https://github.com/abisinan-cp/Data-Transformation-And-Modeling-) | Power BI relationships and validation |
-| [Online Retail Sales](https://github.com/abisinan-cp/Tata-forage-online-sales-data-) | Retail transaction data |
-
-## Highlight
-🏆 Data Analyst of the Week, Route Upskill Academy (Nov 2026)
-
-<img src="divider.gif" alt="" width="100%" />
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-<img src="abisinan-query.gif" alt="SQL query introducing Abisinan Cp, Data Analyst" width="700" />
+### Data Analytics
 
-**Thanks for visiting!**
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+### Other Skills
+
+<img src="https://img.shields.io/badge/Power_Query-742774?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Cleaning-00A98F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Visualization-FF6F00?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 📂 Featured Projects
+
+| Project | Tools | Description |
+|---|---|---|
+| Instacart Market Basket Analysis | Excel, Power Query | Customer purchasing patterns |
+| Loan Portfolio Analysis | Excel, Power BI | Loan portfolio insights |
+| E-commerce Sales Analysis | Excel, SQL | Sales and revenue analysis |
+| Gym Database Project | SQL | Database management and queries |
+
+---
+
+## 🎯 Currently Learning
+
+- Advanced SQL
+- Power BI & DAX
+- Excel for Data Analysis
+- Data Visualization
+- Business Intelligence
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="YOUR_GITHUB_URL">
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+### 💡 Turning Data Into Decisions
+
+**Thanks for visiting my profile! ⭐**
 
 </div>
