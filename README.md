@@ -1,4 +1,8 @@
-# Hi, I'm Abisinan 👋
+<img width="1584" height="396" alt="github banner" src="https://github.com/user-attachments/assets/c347bddc-71c6-4ff3-982e-b428b56b6424" />
+ <img width="900" height="320" alt="abisinan-query" src="https://github.com/user-attachments/assets/0fa6a19b-9b0e-4856-a020-4703cff0a7b6" />
+
+
+# Hi, I'm Abisinan
  
 **Aspiring Data Analyst** | SQL · Python · Tableau · Power BI · Excel
  
