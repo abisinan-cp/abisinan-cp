@@ -1,49 +1,50 @@
 <div align="center">
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Abisinan;Aspiring+Data+Analyst;Turning+Data+into+Insights" alt="Hi, I'm Abisinan, aspiring Data Analyst" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Abisinan%20CP&fontSize=55&animation=fadeIn&fontAlignY=35" width="100%" alt="Abisinan CP" />
  
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Coding animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=500&lines=Aspiring+Data+Analyst;SQL+%7C+Power+BI+%7C+Tableau;Turning+data+into+insights" alt="Typing intro" />
  
-[![Email](https://img.shields.io/badge/Email-abisinan.cp%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abisinan.cp@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-abisinan--cp-181717?style=for-the-badge&logo=github)](https://github.com/abisinan-cp)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abisinan.cp@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abisinan-cp)
  
 </div>
  
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
  
-## 🚀 About Me
+## 👨‍💻 About Me
  
-I'm a **BCom Finance graduate** from the University of Calicut, now training as a **Data Analyst** at Route Upskill Academy. I like connecting numbers to business questions.
+<img align="right" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding animation" />
  
-- 📍 Ponnani, Kerala, India
-- 🌱 Building my skills in SQL, Power BI and Tableau
+- 🎓 Data Analyst student at **Route Upskill Academy**
+- 📘 BCom Finance, **University of Calicut**
+- 📍 Ponnani, Kerala
 - 🏆 Featured as **Data Analyst of the Week** by Route Upskill Academy
+- 🌱 Uploading SQL practice daily
+ 
+<br clear="right" />
  
 ## 🛠️ Tools
  
-<div align="center">
- 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
  
-</div>
+## 🚀 Projects
  
-## 📊 Featured Work
+| Project | Focus |
+|---|---|
+| ⚽ FIFA 2026 Dashboard | Power BI |
+| 🗄️ Daily SQL Practice | SQL queries |
+| 🏋️ FitLife Database | Database design in SQL |
+| 🌿 Green Marketing Study | Survey on consumer attitudes |
  
-| Project | What it is | Tools |
-|---|---|---|
-| ⚽ **FIFA 2026 Analysis** | Interactive dashboard on FIFA 2026 | Power BI |
-| 🗃️ **Daily SQL Practice** | A growing collection of SQL files, updated daily | SQL |
-| 🌿 **Green Marketing Study** | BCom final project on consumer attitudes, based on a survey of 50 people | Survey research |
+<div align="center">
  
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
  
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!;Let's+connect+and+learn+together" alt="Thanks for visiting" />
  
-### 🤝 Open to learning, feedback and data analyst opportunities
- 
-⭐ *Thanks for visiting!*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
  
 </div>
  
