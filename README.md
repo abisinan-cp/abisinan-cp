@@ -60,6 +60,7 @@ I'm a Data Analyst student at Route Upskill Academy, learning by building real-w
 <br>
  
 - [LinkedIn](https://www.linkedin.com/in/abisinan-cp)
+- Email: [abisinan.cp@gmail.com](mailto:abisinan.cp@gmail.com)
  
 </details>
  
